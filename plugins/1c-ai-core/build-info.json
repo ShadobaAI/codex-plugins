@@ -1,8 +1,8 @@
 {
   "plugin": "1c-ai-core",
-  "version": "0.5.5",
+  "version": "0.5.6",
   "profile": "release",
-  "revision": "9424fc6c7bd30c80866e721724b238e59d15a957",
+  "revision": "089b87d978558970118991662d17495c30e2244d",
   "dirty": false,
-  "runId": "45163767073"
+  "runId": "49295554277"
 }

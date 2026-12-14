@@ -1,8 +1,8 @@
 # Source code
 
-1C AI Core 0.5.5
+1C AI Core 0.5.6
 
-https://github.com/ShadobaAI/edt-ai-core/tree/9424fc6c7bd30c80866e721724b238e59d15a957
+https://github.com/ShadobaAI/edt-ai-core/tree/089b87d978558970118991662d17495c30e2244d
 
 Copyright (c) 2026 ShadobaAI and contributors.
 
